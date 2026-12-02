@@ -1,0 +1,10 @@
+{"batch":23,"results":[
+{"threadId":"1a2322e3fe261b90","cardId":"ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6a56d8013d395377ff2d6806","insured":"Randi White","itemsAdded":1,"events":["2026-12-01 — attorney forwarded carrier's reply naming its appraiser plus renewed appraisal demand"],"outcome":"logged","why":"claim 221749 / 403 Kensinger; item renamed once to remove staff name"},
+{"threadId":"1a2325aed3046913","cardId":null,"insured":"","itemsAdded":0,"events":[],"outcome":"unmatched","why":"Liberty Mutual claim 061852446-01 appraisal award/payment letter; no card found by claim number, insured not named"},
+{"threadId":"1a2326db657ebef3","cardId":"ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/69e66b50b2382b3b3f201192","insured":"Kevin Villalobos","itemsAdded":1,"events":["2026-12-01 — our office emailed homeowner the umpire retainer invoice"],"outcome":"logged","why":"claim 003320634 / 3306 Brooktree Ct"},
+{"threadId":"1a2327e11bc332e3","cardId":null,"insured":"Jin Baik","itemsAdded":0,"events":[],"outcome":"unmatched","why":"PA status request names only Jin Baik, no claim number or address; card Jin Baik exists but not confirmed"},
+{"threadId":"1a232a3e09fa909f","cardId":"ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/68b3bd1a5955bded6a9cba4a","insured":"Rosaline Ngwengang","itemsAdded":2,"events":["2026-12-01 — State Farm reply requesting photos","2026-12-01 — our office asked whether last year's photos still valid"],"outcome":"logged","why":"claim 53-88J8-75P = 5388J875P on card; cc email matches"},
+{"threadId":"1a232a94cd5eb01a","cardId":null,"insured":"Sarah Shipman","itemsAdded":0,"events":[],"outcome":"unmatched","why":"claim 5044634094 not on any card; Sarah Shipman card has no claim/address to confirm"},
+{"threadId":"1a232b2538af47fc","cardId":null,"insured":"","itemsAdded":0,"events":[],"outcome":"dropped","why":"Hyatt marketing"},
+{"threadId":"1a232b46de4ec595","cardId":null,"insured":"","itemsAdded":0,"events":[],"outcome":"dropped","why":"Allstate auto-acknowledgment"}
+],"threads":8,"logged":3,"dropped":2,"unmatched":3,"held":0}

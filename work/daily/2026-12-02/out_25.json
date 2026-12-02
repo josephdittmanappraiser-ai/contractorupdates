@@ -1,0 +1,10 @@
+{"batch":25,"results":[
+{"threadId":"1a23310b8715ac26","cardId":"6ad8e5aaa1bb9daa28dcdd53","insured":"Kevin Young","itemsAdded":1,"events":["2026-12-01 — Our office wrote to the carrier's claims contact re no appraiser named after 35 days"],"outcome":"logged","why":""},
+{"threadId":"1a233113076f9a54","cardId":"","insured":"","itemsAdded":0,"events":[],"outcome":"unmatched","why":"Allstate claim 000831371539 (Rich Chastain named); no card found by claim number, no insured name"},
+{"threadId":"1a23324be7a85e41","cardId":"6a0648fb623eafdb8eec19e3","insured":"Miriam Cruz Zamora","itemsAdded":1,"events":["2026-12-01 — Attorney's office asked for status update"],"outcome":"logged","why":"claim 2512794"},
+{"threadId":"1a233289120dcb47","cardId":"","insured":"","itemsAdded":0,"events":[],"outcome":"unmatched","why":"State Farm claim 43-0Q8B-318; no card by claim number, no insured name"},
+{"threadId":"1a2332d474afe24e","cardId":"6aa9bd27e5b2af61a2d58b50","insured":"Cecil Brown","itemsAdded":1,"events":["2026-12-01 — public adjuster shared files, our office confirmed receipt"],"outcome":"logged","why":"created new Email log; claim 0831020994 search hit"},
+{"threadId":"1a23332934abbff0","cardId":"6a6a7b9c5d1379b414fadc80","insured":"Rong Dai","itemsAdded":1,"events":["2026-12-01 — carrier's appraiser followed up"],"outcome":"logged","why":""},
+{"threadId":"1a23352836f6b53f","cardId":"6ac664643bf1ef33f832ab54","insured":"Whittington/Wagner","itemsAdded":1,"events":["2026-12-01 — notice of appraisal"],"outcome":"logged","why":"claim 01010173146"},
+{"threadId":"1a2337900c8c6765","cardId":"","insured":"Kevin Villalobos","itemsAdded":0,"events":[],"outcome":"unmatched","why":"Only name match (card 69e66b50...), no claim/address in email; not confirmed"}
+],"threads":8,"logged":5,"dropped":0,"unmatched":3,"held":0}

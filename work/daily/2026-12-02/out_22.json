@@ -1,0 +1,10 @@
+{"batch":22,"results":[
+{"threadId":"1a231fc175903de1","cardId":"6a42e26d2c31f49b5ecbbfae","insured":"Clarence Beasley III","itemsAdded":0,"events":[],"outcome":"skipped-duplicate","why":"2026-12-01 umpire invoice item already in Email log"},
+{"threadId":"1a231ffd8cfb3d2d","cardId":"6b0ee9152153555308262d6b","insured":"Narsi Sangam","itemsAdded":1,"events":["2026-12-01 — referring contractor sent lead docs and asked for e-sign demand letter to homeowner; our office replied it was sent"],"outcome":"logged","why":"matched on homeowner email in card desc (no claim/address on card); created new Email log"},
+{"threadId":"1a2320889a23a6b9","cardId":"6ad8e5aaa1bb9daa28dcdd53","insured":"Kevin Young","itemsAdded":1,"events":["2026-12-01 — attorney Bowman requested rest of file"],"outcome":"logged","why":"claim 260677499 confirmed in card comments"},
+{"threadId":"1a2320eb41f878bc","cardId":"6a3eddb20988740778685cdf","insured":"Faris Farassati (600-1348130)","itemsAdded":1,"events":["2026-12-01 — umpire invoice sent to contractor"],"outcome":"logged","why":""},
+{"threadId":"1a2321378fb58b4d","cardId":"69fbb26d8f4052477d6af846","insured":"Eduardo Alvaro Socarras","itemsAdded":1,"events":["2026-12-01 — appraiser Wynn conflict 9:30 AM Dec 16"],"outcome":"logged","why":"address matched; one 429 retried after re-read"},
+{"threadId":"1a2321f29391fd8c","cardId":"69a078cbbf22506a8c426284","insured":"Ileana Lopez","itemsAdded":1,"events":["2026-12-01 — umpire invoice sent to Cohen Adjusters"],"outcome":"logged","why":""},
+{"threadId":"1a2321f9dd912f3b","cardId":"6a56d8013d395377ff2d6806","insured":"Randi White","itemsAdded":1,"events":["2026-12-01 — Stephenson new appraisal Euless, offers same-day inspection"],"outcome":"logged","why":"claim 221749 matches PSI-221749"},
+{"threadId":"1a23221f8f101737","cardId":"6a8868bf9facf46fcc2f0300","insured":"John Johnson","itemsAdded":1,"events":["2026-12-01 — Barry Gonsalves forwarded carrier engineering report (twice)"],"outcome":"logged","why":""}
+],"threads":8,"logged":7,"dropped":0,"unmatched":0,"dup":1,"held":0}
