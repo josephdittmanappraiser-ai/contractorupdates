@@ -1,0 +1,102 @@
+{
+ "batch": 8,
+ "results": [
+  {
+   "threadId": "1a1889b771224ded",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6a0dc1355575f952b9f4b522",
+   "insured": "Matthew Samson",
+   "itemsAdded": 1,
+   "events": [
+    "2026-12-01 \u2014 Our office replied to the contractor that the appraisal is still moving forward (carrier's appraiser inspected 11/20, our position sent 11/26, awaiting his)."
+   ],
+   "outcome": "logged",
+   "why": "matched on claim 250B3J484"
+  },
+  {
+   "threadId": "1a18d2e197cd602b",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6ae4b0e710c4bc9b2574bd71",
+   "insured": "Ric Granryd",
+   "itemsAdded": 2,
+   "events": [
+    "2026-12-01 \u2014 One appraiser asked the panel to confirm access for the umpire solo inspection and whether it is December 1 or December 2.",
+    "2026-12-01 \u2014 The same appraiser told the other appraiser that a neighbor of the insured would give access at noon that day."
+   ],
+   "outcome": "logged",
+   "why": "card desc empty; matched on subject claim 0796701522/surname plus existing email log covering same thread"
+  },
+  {
+   "threadId": "1a18e2ec39e16f8a",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6abd6c9b5a7cb1c050cb1cc6",
+   "insured": "Prentis Slaughter",
+   "itemsAdded": 1,
+   "events": [
+    "2026-12-01 \u2014 Our office thanked the insured's law firm for its update that payment of the appraisal invoice is on the way."
+   ],
+   "outcome": "logged",
+   "why": "thread has no claim #; matched via existing email log items for same thread"
+  },
+  {
+   "threadId": "1a19467b08a9ca2f",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6a90b0aba94fec6f880a70c1",
+   "insured": "Krenda Ray",
+   "itemsAdded": 2,
+   "events": [
+    "2026-12-01 \u2014 Our office sent the carrier's appraiser a line-by-line comparison of our estimate against his position.",
+    "2026-12-01 \u2014 The carrier's appraiser agreed to our adjustments except two, sent a revised award and position estimate, and asked our office to review, sign and return the award."
+   ],
+   "outcome": "logged",
+   "why": "claim 0805302072"
+  },
+  {
+   "threadId": "1a19d9e440045918",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6adb807d866a16f39f250154",
+   "insured": "Emily and John Augustat",
+   "itemsAdded": 1,
+   "events": [
+    "2026-12-02 \u2014 The carrier's appraiser sent his own position, saying he saw no storm damage, and suggested bringing in the agreed umpire."
+   ],
+   "outcome": "logged",
+   "why": "claim 5045199471"
+  },
+  {
+   "threadId": "1a19de9938376803",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6adfe9454236fd03ead0b043",
+   "insured": "Godofredo Corpuz",
+   "itemsAdded": 1,
+   "events": [
+    "2026-12-01 \u2014 The carrier's appraiser sent the fully executed appraisal award."
+   ],
+   "outcome": "logged",
+   "why": "claim 0840566491"
+  },
+  {
+   "threadId": "1a19f8e45a83522a",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6ac6db1757d5d56a1fd701e3",
+   "insured": "Manju Mukundan",
+   "itemsAdded": 1,
+   "events": [
+    "2026-12-01 \u2014 Our office sent the carrier's appraiser the estimate file, estimate PDF and photo report."
+   ],
+   "outcome": "logged",
+   "why": "claim 530L7R248"
+  },
+  {
+   "threadId": "1a1a2123fc75d870",
+   "cardId": "ari:cloud:trello::card/workspace/65d7eb00496a914bf3ffb423/6aa41cd344aa9ea5b2ad9954",
+   "insured": "Srikanth Koppisetty",
+   "itemsAdded": 2,
+   "events": [
+    "2026-12-01 \u2014 Carrier's appraiser's office reminded us of the December 2 10:00 AM solo inspection.",
+    "2026-12-01 \u2014 Our office acknowledged and asked for 2-3 hours notice of any change."
+   ],
+   "outcome": "logged",
+   "why": "claim 062074716"
+  }
+ ],
+ "threads": 8,
+ "logged": 8,
+ "dropped": 0,
+ "unmatched": 0,
+ "held": 0,
+ "items": 11
+}
