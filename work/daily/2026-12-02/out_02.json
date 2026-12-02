@@ -1,0 +1,10 @@
+{"batch":2,"results":[
+{"threadId":"1a08335d228be9f4","cardId":null,"insured":"Bodine (surname only)","itemsAdded":0,"events":[],"outcome":"unmatched","why":"Thread has no claim number or address; only surname match to Kody Bodine card"},
+{"threadId":"1a0870026d6e128e","cardId":null,"insured":"","itemsAdded":0,"events":[],"outcome":"unmatched","why":"General umpire-list request, no specific file"},
+{"threadId":"1a0a65eeae2afdae","cardId":"6a99f27e47d5390c92dad711","insured":"Stefanie Cartmill","itemsAdded":3,"events":["2026-12-01 — other appraiser asked umpire re payments","2026-12-01 — umpire confirmed payment, asked who attends","2026-12-01 — our office offered inspection dates"],"outcome":"logged","why":""},
+{"threadId":"1a0ca7abc1dca4a6","cardId":"6a99f27e47d5390c92dad711","insured":"Stefanie Cartmill + Jennifer and Bradley Moore","itemsAdded":2,"events":["2026-12-01 — Remy Caruso asked for status update (Cartmill card)","2026-12-01 — same (Moore card 6a6cff36d3a777b52a87eff8)"],"outcome":"logged","why":"matched on property addresses"},
+{"threadId":"1a0cac2e5cb131ed","cardId":null,"insured":"Mohammad Shaik (Nationwide 300571-GR)","itemsAdded":0,"events":[],"outcome":"unmatched","why":"No card found on Shaik/Mohammad/300571"},
+{"threadId":"1a0d4c4b08ad6d4a","cardId":null,"insured":"Kostas Papageorgiou","itemsAdded":0,"events":[],"outcome":"held-scheduled","why":"Message dated 2026-12-02T13:00Z is after window"},
+{"threadId":"1a0e0fbfac70ee57","cardId":"6ac0297cdc64ad07483af3de","insured":"Gary Hatcher and Sun Law","itemsAdded":2,"events":["2026-12-01 — carrier's appraiser followed up re umpire","2026-12-01 — our office replied file should go to umpire"],"outcome":"logged","why":""},
+{"threadId":"1a0ea8b221640d43","cardId":"6a73b5008c66474f04f99229","insured":"Ajay Palvai","itemsAdded":1,"events":["2026-12-01 — umpire sent signed award"],"outcome":"logged","why":"first of two Email log checklists used"}
+],"threads":8,"logged":4,"dropped":0,"unmatched":3,"held":1}
