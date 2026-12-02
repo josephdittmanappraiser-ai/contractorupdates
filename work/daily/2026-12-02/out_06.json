@@ -1,0 +1,10 @@
+{"batch":6,"results":[
+{"threadId":"1a15ed0511086935","cardId":"6ac579beb4d8e85a4cc6f9dd","insured":"Michael Garcia / Stacy Hammer","itemsAdded":1,"events":["2026-12-01 — The carrier's appraiser sent our office the fully executed appraisal award for our records."],"outcome":"logged","why":"claim 53-0N9N-152 matched"},
+{"threadId":"1a15eef7e034d342","cardId":"6a1e1dcb4ad172b381395b8f","insured":"Rico Hernandez","itemsAdded":2,"events":["2026-12-01 — Our office sent line-by-line comparison to carrier's appraiser","2026-12-01 — Carrier's appraiser replied item by item"],"outcome":"logged","why":"claim 01009848915 matched"},
+{"threadId":"1a1610dfe2ae59e3","cardId":"69f0cf4b6e3b81d8a8b48ec9","insured":"Derek Tilley","itemsAdded":1,"events":["2026-12-01 — The umpire's office asked the carrier's appraiser to send the appraiser position."],"outcome":"logged","why":"claim 01-009-627683 matched"},
+{"threadId":"1a1659cbc7b85eae","cardId":"6ac51e167067231655f2cd83","insured":"Toribio Rivas","itemsAdded":1,"events":["2026-12-01 — The public adjuster's office said it has not yet heard back from the homeowner."],"outcome":"logged","why":"claim 01010058920 matched"},
+{"threadId":"1a169e8219e0cfc1","cardId":"","insured":"Dora Veracruz","itemsAdded":0,"events":[],"outcome":"held-scheduled","why":"only in-window message dated 2026-12-02T13:00Z, after window end"},
+{"threadId":"1a16f369b74ad366","cardId":"","insured":"Srinivas Makam","itemsAdded":0,"events":[],"outcome":"unmatched","why":"card 'Srinivas Makam' has empty description; no claim number or address to confirm (Allstate claim 000841821580)"},
+{"threadId":"1a1756747033c3d1","cardId":"","insured":"Bitla","itemsAdded":0,"events":[],"outcome":"unmatched","why":"no card found for Bitla or claim 7010483200"},
+{"threadId":"1a17a08295242a81","cardId":"6ad1d1a96ef3f2be26d602ff","insured":"Erica Jackson","itemsAdded":1,"events":["2026-12-01 — Our office sent the carrier's appraiser a revised signed award."],"outcome":"logged","why":"address 7726 Shining Glow / claim 7010684108-1 matched; wrote to first Email log"}
+],"threads":8,"logged":5,"dropped":0,"unmatched":2,"held":1,"dup":0}
