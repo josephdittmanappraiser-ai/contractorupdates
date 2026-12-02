@@ -1,0 +1,10 @@
+{"batch":24,"results":[
+{"threadId":"1a232cc176bdc416","insured":"Fortino Martinez","itemsAdded":2,"outcome":"logged"},
+{"threadId":"1a232da1ed733bd7","insured":"Nancy Quintanilla","itemsAdded":2,"outcome":"logged"},
+{"threadId":"1a232f5d9b587c59","insured":"Victor Nevarez","itemsAdded":1,"outcome":"logged","why":"card had no checklist; created Email log"},
+{"threadId":"1a232f5f19902454","insured":"Aisha Ward","itemsAdded":1,"outcome":"logged"},
+{"threadId":"1a232f9ed6736c0b","insured":"Tony Malakkaran","itemsAdded":1,"outcome":"logged"},
+{"threadId":"1a232fd17a4ebcc9","insured":"Emmanuel Karnley","itemsAdded":2,"outcome":"logged"},
+{"threadId":"1a232ff4fc88846f","insured":"Nicholas Aldis","itemsAdded":1,"outcome":"logged"},
+{"threadId":"1a23310b54777691","insured":"Kevin Young","itemsAdded":1,"outcome":"logged","why":"matched on existing log content (demand 10/27, 35 days); card desc lacks claim number"}
+],"threads":8,"logged":8,"dropped":0,"unmatched":0,"held":0}
