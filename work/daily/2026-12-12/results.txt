@@ -22,3 +22,235 @@ B03 1a15eef7e034d342 | TOO-LARGE (Wynn Corps / Marc Dumais) | logged 0
 B03 1a102737e1c08b86 | Carl Copeland — 429, not written | logged 0
 B03 1a213a05784afe55 | ELAINE BROCCOLO — 429, not written | logged 0
 B03 1a03f9aa1f535b36 | TOO-LARGE (Flying Coconuts / Jose Villalta 202510250045) | logged 0
+B09 1a26636dbe085279 | UNMATCHED: insured unnamed — roofer Bill Wilson (texcoroofs), roof report 12332 Maccaroon | logged 0
+B09 1a267232dd6bcbcc | UNMATCHED: James Green Jr., USAA 015493113-800 | logged 0
+B09 1a246e1a5466501b | TOO-LARGE | logged 0
+B09 1a25709624acfbef | David Thomas | logged 1
+B09 1a210d4204db86b7 | ABDULBHAI MAKNOJIYA | logged 1
+B09 1a11d6a5c8203cff | TOO-LARGE | logged 0
+B13 1a1404fbee221107 | TOO-LARGE | logged 0
+B13 1a1219c33b5c2fa2 | TOO-LARGE | logged 0
+B13 1a22faff5d38394e | MOHAMMED KANANI | logged 2
+B13 1a1c779e015f0459 | UNMATCHED: Esteban Chavira (Meraki Pro Roofing, PA), State Farm | logged 0
+B13 1a265b9f22509abf | UNMATCHED: insured unnamed — Carden Roofing, Encompass 260739522 | logged 0
+B13 1a2656680da932f0 | NOISE: inspector-assignment self-note | logged 0
+B17 1a1f642c33fbf139 | Ram Gudavalli | logged 1
+B17 1a257b93922e23e4 | Martin Rangel | logged 1
+B17 1a2667e37a47e71a | Ishmael Bishop | logged 1
+B17 1a213ca2284214dd | Ram Gudavalli | logged 1
+B17 1a1fa57cfb255b9c | Shane & Robin Studdard | logged 1
+B17 1a2339ecefa31678 | Lola Levingston | logged 1
+B18 1a1c0ee40a09f382 | TOO-LARGE | logged 0
+B18 1a14090855bde527 | TOO-LARGE | logged 0
+B18 1a138d42aa8e097d | KEVIN VILLALOBOS (two Email log checklists; used first) | logged 1
+B18 1a266305c564b64b | Ishmael Bishop | logged 3
+B18 1a1e9c6a5c2c359e | TOO-LARGE | logged 0
+B18 1a26561809def4d6 | NOISE: Allstate automated contents notice | logged 0
+B19 1a19e2ef88d54c5d | TOO-LARGE | logged 0
+B19 1a251fd6499496b9 | Fortino Martinez | logged 1
+B19 1a121bceea5ece5e | TOO-LARGE | logged 0
+B19 1a254dc51e59fd4f | Narsi Sangam - 12-29 | logged 0 | skipped-duplicate 1
+B19 1a1b3d744084ec50 | TOO-LARGE | logged 0
+B19 1a136b6b467efe53 | TOO-LARGE | logged 0
+B20 1a0ac331565f70e7 | TOO-LARGE | logged 0
+B20 1a12c855aca3ba58 | UNMATCHED: John Brackett, State Farm 43-96G3-51K, 213 Harmon Rd Hurst | logged 0
+B20 1a260c9c29cff2ff | Shane Baptiste - Write it up high | logged 1
+B20 1a26273513316643 | Narsi Sangam - 12-29 | logged 3
+B20 1a1f5347769c56f0 | Andres Garcia | logged 1
+B20 1a241b42a70e792c | MELISSA CRUZ and FRANCISCO QUESADA-PANEQUE | logged 2
+B21 1a185a720cc1ed16 | Maurice Scott | logged 1
+B21 19da6f949df820dc | Maria Carreon | logged 1
+B21 1a2518248687d6c8 | Troy Louis | logged 1
+B21 1a2661d99477e26e | NOISE: Farmers portal notice 7010217750-1-2 | logged 0
+B21 1a19f8e45a83522a | Manju Mukundan | logged 1
+B21 1a1f4e4fbd7d2d10 | Janice Alcalon - Inspection: 12/11 | logged 1
+B23 1a26805e02b109f7 | Abel Mondragon | logged 1
+B23 1a15535e9f062ba3 | GINA MILLETT | logged 1
+B23 1a26672d8b44c517 | Lacheria & Kristopher VanBuren | logged 1
+B23 1a16958091651a32 | OLGA ZAPATA | logged 1
+B23 1a0a11c99c0c74fe | HUY TRONG HOANG | logged 1
+B23 1a147fb7d30910b7 | Lacheria & Kristopher VanBuren | logged 1
+B14 19f68a402e1070a2 | TOO-LARGE | logged 0
+B14 1a25cd49475ff03b | Saud Miron | logged 1
+B14 1a2668ccac53accf | UNMATCHED: insured unnamed — American Modern status letter, claim 196263AB | logged 0
+B14 1a238c6f0b30347f | UNMATCHED: insured unnamed — umpire thread, inspection 12/16 1pm, concrete driveway dispute | logged 0
+B14 1a265b6c7ecd4155 | ORLANDO PENA - AD/ 12-15 | logged 1
+B14 1a0350e2c968cf97 | TOO-LARGE | logged 0
+B10 19f678bc2fa12699 | TOO-LARGE | logged 0
+B10 1a071617e6bfb609 | TOO-LARGE | logged 0
+B10 1a1035b3c2447ac3 | TOO-LARGE | logged 0
+B10 1a1ad95bc7494cf8 | TOO-LARGE | logged 0
+B10 1a25a64b5f5c1fb5 | JULIAN VIZCAINO (0822885299) | logged 2
+B10 1a26359e59a0da24 | ARNAB BANERJI | logged 1
+B12 1a260a37dcf83d64 | ABDULBHAI MAKNOJIYA (two Email log checklists; used first) | logged 1
+B12 1a22e1b7b3ed56a8 | TOO-LARGE | logged 0
+B12 1a26694217218167 | UNMATCHED: James McKinney, USAA 020076526-803 (check mailed 12/10) | logged 0
+B12 1a1ebc5e709decde | Ryan Afonso | logged 1
+B12 1a0f96ca6fc1a4fa | TOO-LARGE | logged 0
+B12 1a1d16b48e8b60f1 | TOO-LARGE | logged 0
+B06 1a232da1ed733bd7 | HELD: scheduled send 12-12 13:00Z to Bobby Clark (RYZE/Allstate) re Nancy Quintanilla | logged 0
+B06 1a1d5b3c1e8599b5 | Juan Ochoa | logged 1
+B06 1a266a745bb2aaed | UNMATCHED: John Newman, State Farm 43-0T8K-743, 4905 Gun Club Rd Temple | logged 0
+B06 1a26642949fc8b6a | Frances Wylie (wording 'signed' to fix) | logged 1
+B06 1a2536c66770a7ac | UNMATCHED: Gautham Ravi, Safeco/Liberty 061249206-01, 2004 Fort Stockton Dr Forney | logged 0
+B06 1a2657153270aae9 | Jarrod Moss | logged 1
+B05 1a22ce626ce22631 | HELD: scheduled send 12-12 13:00Z to carrier appraiser, Diaz SF 53-0W1Z-014 Round Rock | logged 0
+B05 1a2674ab245e6781 | Luis Burgos - waiting on interior sketch | logged 1
+B05 1a10849bc2c04d8a | ROBERT MARTINEZ (claim 0823965371) | logged 1
+B05 1a266438ca5ee8d6 | FELIPE SERRANO (wording 'signed'/'DOA/SOU' to fix) | logged 1
+B05 1a19467b08a9ca2f | KRENDA RAY (email: Kenda Ray; claim 0805302072 matches) | logged 1
+B05 1a265773896e34e9 | NOISE: Estimates Sent self-note | logged 0
+R429 1a102737e1c08b86 | Carl Copeland | logged 1
+R429 1a213a05784afe55 | ELAINE BROCCOLO | logged 1
+FIX Frances Wylie item reworded (no 'signed'); FELIPE SERRANO item reworded (no 'signed', no DOA/SOU)
+B16 1a05cf9ad08ae815 | TOO-LARGE | logged 0
+B16 1a257f5463cc18af | 429 — UNMATCHED Curtis Salter (Travelers I6Q0931001H); Carias Green/biBerk and Bruner/USAA 003273567 not searched | logged 0
+B16 1a2667f88abcac66 | 429 — Blake Barnard not written | logged 0
+B16 1a24256f6978303a | 429 — ANIJITH MENANI not written | logged 0
+B16 1a234fa6f2319e74 | 429 — Studdard 43-98P0-87W not written | logged 0
+B16 1a265623ad5766f0 | 429 — All Home Exteriors / Billy Thomas not checked | logged 0
+B15 1a19c125c7d8c085 | TOO-LARGE | logged 0
+B15 1a257f8736356827 | 429 — Marina Juarez not written | logged 0
+B15 1a1eec608e28da38 | TOO-LARGE | logged 0
+B15 1a26611e2cd97e4a | 429 — Kyung and Yunhui Lee not written | logged 0
+B15 1a265b96b9053f88 | 429 — Kyung and Yunhui Lee not written | logged 0
+B15 1a1659cbc7b85eae | TOO-LARGE | logged 0
+B29 1a22370d9228d87e | Daniel and Dina Robinson | logged 1
+B29 1a266d7762f3ae5e | JERONIMO ROLO | logged 2
+B29 1a11cc5635158b3e | NOISE: one-way overdue-invoice reminder | logged 0
+B29 1a265f8b371c93f5 | UNMATCHED: Tomas Corzo, 1404 Quaker Ridge Dr Austin | logged 0
+B29 1a2440b5c95d3656 | Emily and John Augustat | logged 1
+B29 1a23e57223dd9a6d | Linu Varghese | logged 1
+B33 1a1843ed1db1b492 | ALEXIS WATTS | logged 1
+B33 1a266c23eeeb7507 | NOISE: Farmers portal notice | logged 0
+B33 1a23c457253868c8 | Shane & Robin Studdard | logged 2
+B33 1a265e7adf3a9f59 | Bruce and Mary Havel | logged 1
+B33 1a25f4af96e5bae8 | Vanessa Mitchell | logged 1
+B33 1a264f9f7a9e392f | Claudia Santizo (created Email log) | logged 1
+B22 1a25b86e43a0f452 | Philip Carrarini | logged 4
+B22 1a16ead65c924060 | Carol Knight | logged 2
+B22 1a154a9208b244a2 | EVA DE LA GARZA - [Water/5395W868S] | logged 1
+B22 1a247c62f51a97f4 | UNMATCHED: Jett Baker, Travelers JDM1543, 2202 Mission Hill Cir #104 Austin | logged 0
+B22 1a1ad4f65d0b1dab | Joetilda Hamilton | logged 1
+B22 1a1566f56a46bf72 | UNMATCHED: Steve & Tanya Hanshaw, Travelers policy 615600091-633-1 | logged 0
+B08 1a1c67c10b8eb88b | TOO-LARGE | logged 0
+B08 1a0a6b99953a976f | TOO-LARGE | logged 0
+B08 1a2542c5639c5f75 | Manuel Perez Osorio | logged 2
+B08 19da2e040e9ca81b | Melody Kirksey | logged 1
+B08 1a265c6404f1dfe6 | UNMATCHED: insured unnamed — Allstate Texas Lloyds 000835428731, Wynn Corps, carrier appraiser Dwayne Stewart | logged 0
+B08 1a264a7d4c9fb4f8 | ORLANDO PENA - AD/ 12-15 | logged 2 | skipped-duplicate 1
+B30 1a2679e0360c1f67 | Manuel Perez Osorio | logged 1
+B30 1a242f85684789e2 | UNMATCHED: Veronica Natividad, Farmers 5044232547-1 (only mentioned on Apple Tirones card) | logged 0
+B30 1a2423b77a44bcff | Jennifer Compian | logged 1
+B30 19feba2520b90d89 | Hipolito Covarrubias | logged 1
+B30 1a04efa903562904 | Dennis Sump | logged 1
+B30 1a17de5ef2d93496 | HUY TRONG HOANG | logged 1 | skipped-duplicate 1
+RA 19f678bc2fa12699 | Kristy Freeman | logged 1
+RA 1a071617e6bfb609 | OSWALD DUFFAS | logged 1
+RA 1a1035b3c2447ac3 | Randy Benoit | logged 1
+RA 1a1ad95bc7494cf8 | Candice Lester | logged 1
+RA 1a22e1b7b3ed56a8 | Aisha El-Amin | logged 1
+RA 1a0f96ca6fc1a4fa | JULIAN VIZCAINO | logged 1 | skipped-duplicate 1
+B00 1a25cf0f54cd1881 | HELD: follow-up to Grace Diaz scheduled 2026-12-14 (Castillo, Texas Farm Bureau 20243673/20243134) | logged 0
+B00 1a267799d1b35b20 | Patrick Blatti (created Email log) | logged 2
+B00 1a2617a4ca88a0bc | Andy Sendejo and Melissa Alaniz | logged 3
+B00 1a2665dc4edd4483 | NOISE: Farmers portal notice | logged 0
+B00 1a23ea0fc6a7a650 | Sharon and Mason Garrett | logged 1
+B00 1a25f7c0662eb8d8 | Herbert Wright | logged 1
+B00 1a2596fb15ee2cd4 | Pedro Rico | logged 2
+B28 1a234c64718b8dfa | GEORGE & SANDRA MAHLER TEER | logged 5
+B28 1a23f37ee35eb3a4 | SOMYA ROY | logged 2
+B28 1a14625a8d91b262 | KATHY NGO | logged 1
+B28 1a2479d711ad4464 | Andrew & Abigail Swift | logged 1
+B28 1a2659553ad68ea6 | Pedro Rico | logged 1
+B28 1a197903945c9771 | VICTORIA STANLEY | logged 1
+B02 1a2480936c41fb92 | HELD: scheduled send 12-12 13:00Z to Alex Rippee, Bharal 7010648587-1-1 Leander | logged 0
+B02 1a2676bac3706a2e | UNMATCHED: John Newman, State Farm 43-0T8K-743, Temple | logged 0
+B02 1a265b8ca155d48c | MIKE COSSU (created Email log) | logged 3
+B02 1a2664e86516fa59 | NOISE: Neil Patel newsletter | logged 0
+B02 1a218bdb084f5ea5 | GUSTAVO URETAFRIAS | logged 1
+B02 1a261d7cbf01faab | Bruce and Mary Havel | logged 1
+RE 1a1c67c10b8eb88b | Jonathan Kelley | logged 1
+RE 1a0a6b99953a976f | RANDAL YOAKUM | logged 2
+RE 1a1c29709cc24387 | HELD: scheduled send 12-12 13:00Z | logged 0
+RE 1a10d3429adb9e8b | Melody Kirksey | logged 1 | skipped-duplicate 1
+RE 1a0495b89f4af771 | LASHAY LARUE | logged 1
+RG 1a19c125c7d8c085 | EHSANUL and FERDOUS HUQ | logged 1
+RG 1a1eec608e28da38 | Amanda Zuniga (two Email logs; used first) | logged 1
+RG 1a1659cbc7b85eae | Toribio Rivas | logged 1
+RG 1a05cf9ad08ae815 | Pradeep Parad and Anjana Parad | logged 1
+RF 1a111ac71fb2f2e6 | ELIZABETH DANAHER | logged 1
+RF 1a139c12fcdf2a44 | ALBERT RODRIGUEZ (two Email logs; used first) | logged 1
+RF 1a1360d72d9c5030 | JACKIE ERIS | logged 1
+RF 1a1eaca3ff53bf3a | Jose Viteri | logged 1
+RF 1a1a8b33a838aa3a | Van Robert | logged 1
+RC 1a1b3d744084ec50 | SHARON WATSON | logged 1
+RC 1a136b6b467efe53 | Damian Janociak | logged 1
+RC 1a1c0ee40a09f382 | ESTHER CAMPOS | logged 1
+RC 1a14090855bde527 | Robert & Jill Graham - UMPIRE | logged 1
+RC 1a1e9c6a5c2c359e | ELAINE BROCCOLO | logged 2
+RC 1a1404fbee221107 | Jason Moeller | logged 1
+B01 1a2687f6a38735af | HELD: scheduled send 12-12 13:00Z to W. Pennington (Conquest Claims) re Taw Goh & Pei Gim Loo | logged 0
+B01 1a179f8baca60588 | TOO-LARGE | logged 0
+B01 1a265b20a30f6e3b | LOUIS SAPP III (created Email log) | logged 4
+B01 1a23c95079ca9fac | FRANCISCO JIMENEZ - 12-17 | logged 1
+B01 1a1fef57de1567e8 | Norma Lopes (two Email logs; used first) | logged 2
+B01 1a26588a4cad090a | Dennis & Cheryl Fielder | logged 1
+B01 1a264f377f2ebf85 | NOISE: website-form spam | logged 0
+B25 1a2665b065439b5a | Max Arriagada | logged 3
+B25 1a1d7102316520ff | ORFILIA GANDARILLA | logged 2
+B25 1a22dca9fdfe7a73 | UNMATCHED: Veronica Natividad, Farmers 5044232547-1, 4713 Joseph Rodriguez Dr El Paso | logged 0
+B25 1a26609310d73328 | UNMATCHED: Demetri Parisi, USAA 037571466-801 (supplement after reinspection) | logged 0
+B25 19f5cc716f948f59 | Emily Conger | logged 1
+B25 1a1ec6a6b4eb3329 | Matthew Samson | logged 1
+B31 1a1ae32e83f49d46 | John & Tiffany Romney - UMPIRE | logged 2
+B31 1a266ccf03d566a2 | CONNICE KIMBER (created Email log) | logged 1
+B31 1a258b83b4f95cbf | UNMATCHED: James McKinney, USAA 020076526-803, 1108 Reed St Hurst | logged 0
+B31 1a265f3be35cc875 | UNMATCHED: insured unnamed — Allstate 000836651810 (appraisal adjuster intro) | logged 0
+B31 1a16904c4ab8d9b7 | UNMATCHED: Bruce & Debbie Pettengill, Allstate 0834459380, 2830 Firecrest Dr Katy | logged 0
+B31 1a26218573d3f866 | UNMATCHED: Esteban Chavira, State Farm 43-0M2M-855 | logged 0
+B32 1a0f30741c7e202b | UNMATCHED: Hoseong Cho & Penelope Deolveira, file 057046-GR (Wynn Corps / umpire invoice) | logged 0
+B32 1a266c44a9897eac | NOISE: Allstate portal notice | logged 0
+B32 1a26663fe654a790 | NOISE: general photo guidance to inspector | logged 0
+B32 1a265f245b8861c5 | Ritesh Vimal Motipara | logged 1
+B32 1a2658f562f43b44 | JAMES ANDERSON | logged 1
+B32 1a264fb0cbeef901 | Alicia Correa (matched on claim 0805161510; email names Armando Correa; created Email log) | logged 1
+RH 1a179f8baca60588 | Shaofeng Yang | logged 3 | skipped-duplicate 1
+B26 1a267ec966390be1 | Savalia Phillips | logged 3
+B26 1a266ec6f1bf35c5 | Bruce and Mary Havel | logged 2
+B26 1a265dc17af5d7f2 | Juan Aviles Barrera (created Email log) | logged 5
+B26 1a027846c86c7a52 | Thomas Devery and Bruny Devery | logged 1
+B26 1a2606563fef62e3 | Juan Ochoa | logged 1
+B26 1a22d88a540a9ac6 | MICHAEL MILLER | logged 1
+R429b 1a257f8736356827 | Marina Juarez | logged 1
+R429b 1a26611e2cd97e4a | Kyung and Yunhui Lee | logged 1
+R429b 1a265b96b9053f88 | Kyung and Yunhui Lee | logged 1
+R429b 1a2667f88abcac66 | Blake Barnard (created Email log; 'AR' read as adjuster's report — verify) | logged 1
+R429b 1a24256f6978303a | ANIJITH MENANI | logged 1
+R429b 1a234fa6f2319e74 | Shane & Robin Studdard | logged 1 | skipped-duplicate 1
+R429b 1a265623ad5766f0 | UNMATCHED: Billy Thomas / All Home Exteriors (Momentum Solar contract) | logged 0
+R429b 1a257f5463cc18af | UNMATCHED: Curtis Salter (Travelers I6Q0931001H); Carias Green (biBerk N9BP401519, Cedar Park); Bruner (USAA 003273567) — attorney Kevin Weisser | logged 0
+RD 1a1219c33b5c2fa2 | STEVEN RODRIGUEZ | logged 1
+RD 1a246e1a5466501b | Charles Blake | logged 2
+RD 1a11d6a5c8203cff | SINDHU PRASANNA KUMAR | logged 1
+RD 19efb765ed642b6e | UNMATCHED: Marc Dumais, AAA 017283824 (John Wynn asks whether to accept umpire's offer; only Apple Tirones triage card mentions it) | logged 0
+RD 1a15eef7e034d342 | Rico Hernandez (two Email logs; used first) | logged 1
+RD 1a03f9aa1f535b36 | JOSE VILLALTA | logged 1
+B24 1a22367945faa7b5 | KARIM and NANCY ISKANDER | logged 1
+B24 1a049f37b09ba4d2 | UNMATCHED: Jian Qu, Allstate 0831012182 (only a Jian Wu card) | logged 0
+B24 1a20f17c19ef14b1 | Moises Rivera-Diaz (two Email logs; used first) | logged 2
+B24 19ff64542f76e431 | UNMATCHED: Debra Gill, USAA, 2619 Wilderness Way New Braunfels | logged 0
+B24 1a185b47ffc1b184 | ALEJANDRO BENITEZ | logged 1
+B24 1a133fe2d25bf9bf | Chonzen Chiu Kei-Hwa Chiu | logged 1
+RB 1a1d16b48e8b60f1 | Isabel Figueroa | logged 1
+RB 19f68a402e1070a2 | Travis Sauer (two Email logs; used first) | logged 1
+RB 1a0350e2c968cf97 | Eric Vega | logged 2
+RB 1a0ac331565f70e7 | Aseem Sharma | logged 1
+RB 1a19e2ef88d54c5d | Piyoosh Pant | logged 1
+RB 1a121bceea5ece5e | Denise Hall | logged 3
+B27 1a267cefa1e07d95 | UNMATCHED: Gary Chappell (Stronghouse job S1TX-18311), 2910 Harlow Rd Commerce | logged 0
+B27 1a266eb9b177e129 | DENTOR LANIOHAN | logged 1
+B27 1a24709e1d9a39aa | SACHIN KHOLAMKAR | logged 2
+B27 1a266047ce4c9d6b | Chonzen Chiu Kei-Hwa Chiu | logged 1
+B27 1a015cb5a855e6dc | Eric Vega | logged 1
+B27 1a264268f41039ca | JAMES ANDERSON | logged 2
