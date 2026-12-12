@@ -16,3 +16,9 @@ B11 1a26696a0419cfb3 | NOISE: Send.co alerts | logged 0
 B11 1a2663a0672380c4 | UNMATCHED: Alonzo Haynes, Allstate 0834698317, El Paso (only Bruce Haynes card, different claim) | logged 0
 B11 1a21378b070cd2f7 | Patricia Medlin- paid | logged 1
 B11 1a1a8b33a838aa3a | TOO-LARGE | logged 0
+B03 1a1ebb6c0820b11c | HELD: scheduled send 12-12 13:00Z, Natanael Salais Allstate 0838951977 | logged 0
+B03 19efb765ed642b6e | TOO-LARGE (Rico Hernandez, Optimum 01009848915, Austin) | logged 0
+B03 1a15eef7e034d342 | TOO-LARGE (Wynn Corps / Marc Dumais) | logged 0
+B03 1a102737e1c08b86 | Carl Copeland — 429, not written | logged 0
+B03 1a213a05784afe55 | ELAINE BROCCOLO — 429, not written | logged 0
+B03 1a03f9aa1f535b36 | TOO-LARGE (Flying Coconuts / Jose Villalta 202510250045) | logged 0
