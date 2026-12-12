@@ -1,0 +1,18 @@
+B04 1a1c29709cc24387 | TOO-LARGE | logged 0 | skipped-duplicate 0
+B04 1a2675e765e5bc78 | NOISE: Marriott Bonvoy marketing email | logged 0 | skipped-duplicate 0
+B04 1a266ad3091958cc | Willie and Emma Jean Oates (also asks about UNMATCHED: Cynthia Madden, All Home Exterior Solutions referral, claim 0841341456 - no card found) | logged 1 | skipped-duplicate 0
+B04 1a10d3429adb9e8b | TOO-LARGE | logged 0 | skipped-duplicate 0
+B04 1a265cdc997e5dcf | NOISE: Deluxe marketing email | logged 0 | skipped-duplicate 0
+B04 1a0495b89f4af771 | TOO-LARGE | logged 0 | skipped-duplicate 0
+B07 1a22a7be48fbe35a | HELD: scheduled send 2026-12-12 13:00Z to Ron Sorenson, Salinas 01-009-18195 | logged 0
+B07 1a267371f3aba87b | NOISE: LinkedIn job alert | logged 0
+B07 1a111ac71fb2f2e6 | TOO-LARGE | logged 0
+B07 1a2664144e65553f | NOISE: USAA auto-acks | logged 0
+B07 1a139c12fcdf2a44 | TOO-LARGE | logged 0
+B07 1a265713cb609caf | ARNAB BANERJI | logged 2
+B11 1a1360d72d9c5030 | TOO-LARGE | logged 0
+B11 1a1eaca3ff53bf3a | TOO-LARGE | logged 0
+B11 1a26696a0419cfb3 | NOISE: Send.co alerts | logged 0
+B11 1a2663a0672380c4 | UNMATCHED: Alonzo Haynes, Allstate 0834698317, El Paso (only Bruce Haynes card, different claim) | logged 0
+B11 1a21378b070cd2f7 | Patricia Medlin- paid | logged 1
+B11 1a1a8b33a838aa3a | TOO-LARGE | logged 0
