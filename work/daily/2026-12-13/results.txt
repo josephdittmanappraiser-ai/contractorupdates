@@ -34,3 +34,15 @@ B20 1a26b5595a62a0de | UNMATCHED: Sara McCoy / Sarah Johnson, Farmers 5036324153
 B20 1a1eb9a260a7446b | NOISE: bare thank-you | logged 0
 B20 1a26b4f9c353d600 | UNMATCHED: Sara McCoy / Sarah Johnson, Farmers 5036324153-1 (settlement notice) | logged 0
 B20 1a18de779ee0d839 | Gary Dow | logged 1
+B04 1a0fcb4fae51b1c4 | Shanee Adetunji | logged 1
+B04 1a1405eebba6ef36 | Sheena & Rodney Hall | logged 1
+B04 1a1699642f729646 | Brijesh Patel | logged 1
+B04 1a186f8b8b9bdf3e | Crystal Garretson | logged 1
+B04 1a19d5efcbda3706 | MICHAEL MAXWELL | logged 1
+B04 1a1168cfffb20465 | Raymond Arnold | logged 1
+B03 1a26611e2cd97e4a | Kyung and Yunhui Lee | logged 1
+B03 1a1fe328040d9753 | NOISE: out-of-office | logged 0
+B03 1a0dd9fcd81ffa93 | Raquel Garcia | logged 1
+B03 1a1deef0a165c108 | Linda Champlin | logged 1
+B03 1a0e73e05c5d7881 | Hector Siaosi (card has 2 Email log checklists) | logged 1
+B03 1a1363bcd99aa0c1 | Norma Castillo & Francisco Martinez (card has 2 Email log checklists) | logged 1
