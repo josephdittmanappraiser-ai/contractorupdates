@@ -112,3 +112,22 @@ B02 1a23774f181f6103 | LAURA MARIN | logged 1
 B02 1a26de068486d57b | NOISE: general umpire-preference question to attorneys, no file | logged 0
 B02 1a2615d51b2fd261 | Jarrod Moss | logged 1
 B02 1a2617a4ca88a0bc | Andy Sendejo and Melissa Alaniz | logged 1
+R4 1a259ee08064247e | My Kim Dang (Kevin Ho thread; matched via homeowner email + card comments; new Email log checklist created) | logged 1
+R4 1a1f642c33fbf139 | Ram Gudavalli (earlier 429 write had not landed) | logged 1
+R2 1a0a0f32eb298c34 | UNMATCHED: Jeff & Francine Perez, Nationwide 068339-GR | logged 0
+R2 1a0d3da150432b52 | UNMATCHED: Dena Williams, Liberty Mutual 061826503 | logged 0
+R2 1a05c456a7ee188a | UNMATCHED: Ronald Orr, Allstate 0831160627, Carrollton | logged 0
+R2 1a22de8f892886bb | TROY GRIFFIN | logged 1
+R2 1a1f914e50674e9f | KEVIN NAYFEH | logged 1
+B25 1a26b01ed88230cc | NOISE: Send.co alerts | logged 0
+B25 1a243ffc92410d6d | Cody Cooper | logged 2
+B25 1a246b0c2cb87ff8 | Daniel and Dina Robinson | logged 1
+B25 1a22d6c0dbefb498 | Ana Portillo | logged 1
+B25 1a213d6a5d8438df | Irma Sanchez | logged 1
+B25 1a266305c564b64b | Ishmael Bishop | logged 1
+B06 1a1c6dc424fed9e0 | AUDREY SKWERES | logged 1
+B06 1a1c1b95c62a1742 | Dhananjaya Kayarthaya (2 Email log checklists) | logged 1
+B06 1a1b2a4aa96b834a | Servando Flores Campos | logged 1
+B06 1a26dbbd2f051441 | Jonathan Kelley | logged 1
+B06 1a26d4413088938a | Ishmael Bishop | logged 3
+B06 1a0892115ec3f566 | MARY KRANIG | logged 1
