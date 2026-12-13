@@ -70,3 +70,27 @@ B19 1a16e6fc51283f75 | BRADLEY LEIRE and LINDSEY ROSS | logged 1
 B19 1a1dc4a1eccc5dc5 | BART HARRINGTON | logged 1
 B19 1a231fc175903de1 | Clarence Beasley III | logged 1
 B19 1a26b6040f4f49c3 | JUSTIN ANDERSON | logged 1
+B16 1a22da55621d3612 | UNMATCHED: Heather Rozzell, Allstate 0839601316 | logged 0
+B16 1a1b2ba41ba04b9b | UNMATCHED: Abilene Swimming Club, Selective 22898532, Abilene | logged 0
+B16 1a0ca05e2aa9a472 | UNMATCHED: Phillip & Amber Underwood, State Farm 43-97L7-57D, Abilene | logged 0
+B16 19f38a02a1e8240b | UNMATCHED: Ziqi Wang, Mercury TXHO-00044466 | logged 0
+B16 1a1e0db45c5356e4 | UNMATCHED: Nalini Tammana, Liberty Mutual 061746230, Murphy | logged 0
+B16 1a06d9c3e2543daa | UNMATCHED: Solomon & April Griffin, Nationwide 033932-GR, El Paso | logged 0
+B12 1a265f245b8861c5 | Ritesh Vimal Motipara | logged 1
+B12 1a17a31b702acd0a | GINA MILLETT | logged 1
+B12 1a259cf8830bc7bc | Ben Haley | logged 1
+B12 1a26bf5f36258bbd | ORFILIA GANDARILLA | logged 1
+B12 19fd99c0581c5900 | PETER MORA AND CLAUDIA GALVAN | logged 1
+B12 1a25cd6e452e06bc | Lourdes Mckenna | logged 2
+B08 1a26caf4ec81b03c | NOISE: Google Workspace notice | logged 0
+B08 1a26cadd96b21a68 | Damian Janociak | logged 1
+B08 1a26cac44b2da6b4 | NOISE: SonicRun verification | logged 0
+B08 1a26ca591201e6cc | ABEL RAMIREZ (2 Email log checklists) | logged 1
+B08 19f8155247163d49 | ABEL RAMIREZ | logged 1
+B08 1a26588a4cad090a | Dennis & Cheryl Fielder | logged 1 | skipped-duplicate 1
+B23 1a2101e734641f14 | Mazen Nabil Doha | logged 1
+B23 1a26b2f16395d919 | NOISE: out-of-office | logged 0
+B23 1a05dd6ed7c9f530 | John Strange | logged 1
+B23 1a1451c5c9cc16a4 | Sharon and Mason Garrett | logged 1
+B23 1a179f8baca60588 | UNMATCHED: umpire file, 4105 Churchill Downs Dr, Austin 78746, State Farm (insured not named) | logged 0
+B23 19f6b77b2bcca2d2 | Fernando Garcia | logged 2
