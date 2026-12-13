@@ -10,3 +10,9 @@ B05 1a11ba685233ae50 | RETRY-429: Vanessa & Howard Jones card matched | logged 0
 B05 1a1545bda8545b0c | RETRY-429: Alberto Bazaldua card matched | logged 0
 B05 1a1312eb54c8b0f4 | RETRY-429: Tara & Lloyd Devinney card matched | logged 0
 B05 1a1a30986704a164 | RETRY-429: TONY MALAKKARAN card matched | logged 0
+B13 1a26bd112405c678 | UNMATCHED?: Ofelia Bernal, Allstate 0827947599, Florence TX | logged 0
+B13 1a247c630b267b0d | UNMATCHED?: Fidencia Mondragon, Liberty Mutual 061217720-01, Austin TX | logged 0
+B13 1a26bd109d8edc54 | UNMATCHED?: Billy Thomas, Allstate, North Richland Hills TX | logged 0
+B13 1a26bd107f56a8e5 | UNMATCHED?: Vijaya Bandi, ASI 1601394-264402, Seagoville TX | logged 0
+B13 1a1e16d6b4d48fa7 | UNMATCHED?: Yen-Thi Kim Nguyen, SageSure HO-2025-415944117, Katy TX | logged 0
+B13 19ff79258daed288 | UNMATCHED?: Cody Wherley, Allstate 0795806488 | logged 0
