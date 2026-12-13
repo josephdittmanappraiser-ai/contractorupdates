@@ -173,3 +173,10 @@ B27 1a26a9315f57d618 | UNMATCHED: Joong Kim, USAA 003503066-802 | logged 0
 B27 1a2663a0672380c4 | UNMATCHED: Alonzo Haynes, Allstate 0834698317, El Paso | logged 0
 B27 1a26a8c9eceda48c | NOISE: internal self-note | logged 0
 B27 1a2687f6a38735af | Taw Goh and Pei Gim Loo | logged 1
+B28 1a2480936c41fb92 | Ashish and Divya Bharal | logged 1
+B28 1a1ebb6c0820b11c | NATANAEL SALAIS | logged 1
+B28 1a1c29709cc24387 | Amal Wasim and Syed Nizami | logged 1
+B28 1a22ce626ce22631 | Ricardo Diaz | logged 1
+B28 1a232da1ed733bd7 | NANCY QUINTANILLA | logged 1
+B28 1a22a7be48fbe35a | Felipe Salinas (existing 12-12 item names wrong sender) | logged 0 | skipped-duplicate 1
+B28 1a1c67c10b8eb88b | Jonathan Kelley | logged 3
