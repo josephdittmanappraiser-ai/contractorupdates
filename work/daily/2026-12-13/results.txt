@@ -46,3 +46,27 @@ B03 1a0dd9fcd81ffa93 | Raquel Garcia | logged 1
 B03 1a1deef0a165c108 | Linda Champlin | logged 1
 B03 1a0e73e05c5d7881 | Hector Siaosi (card has 2 Email log checklists) | logged 1
 B03 1a1363bcd99aa0c1 | Norma Castillo & Francisco Martinez (card has 2 Email log checklists) | logged 1
+B07 1a136225a94a3657 | CHERYL TUCKER | logged 1
+B07 1a243d10f22efcd4 | JOSEPH GOMEZ | logged 1
+B07 1a26cba3fd3d84b3 | Clayton and Amy Hildebrand | logged 1
+B07 1a26cb5d1a37725c | GINA MILLETT | logged 1
+B07 1a23e57223dd9a6d | Linu Varghese | logged 1
+B07 1a26cb3348803918 | Timothy Mclaine | logged 1
+B18 1a15c0bfc76e85fd | NICOLE WU and SIU LUNG DAVID LAW | logged 1
+B18 1a26baf502dc0b2b | NOISE: SEO spam | logged 0
+B18 1a260b8f126eadef | Derrick Svelnys | logged 1
+B18 1a26ba2b69634159 | NOISE: SEO spam | logged 0
+B18 1a22367945faa7b5 | KARIM and NANCY ISKANDER | logged 1
+B18 1a22dca9fdfe7a73 | UNMATCHED: Veronica Natividad, Farmers 5044232547-1, El Paso | logged 0
+B21 1a070a148db7e238 | Denise Briceno | logged 2
+B21 19fd500ede951e59 | NOISE: bare thank-you (Maria Benitez) | logged 0
+B21 1a25b6fb12c55461 | UNMATCHED: Andrew Shepard, Allstate 0841942022, El Paso | logged 0
+B21 1a241ffbfa2254f8 | UNMATCHED: Ana & Andres Meza, Farmers 5045655370-1, El Paso | logged 0
+B21 1a18ddb83b65f890 | Lilian Perry - Water Claim | logged 1
+B21 1a2567b1ac52e3df | MARIO VILLARREAL | logged 1
+B19 1a26b84b7091b46b | Cody Cooper | logged 1
+B19 1a193117d7d0d964 | Kristie Green | logged 2
+B19 1a16e6fc51283f75 | BRADLEY LEIRE and LINDSEY ROSS | logged 1
+B19 1a1dc4a1eccc5dc5 | BART HARRINGTON | logged 1
+B19 1a231fc175903de1 | Clarence Beasley III | logged 1
+B19 1a26b6040f4f49c3 | JUSTIN ANDERSON | logged 1
