@@ -94,3 +94,9 @@ B23 1a05dd6ed7c9f530 | John Strange | logged 1
 B23 1a1451c5c9cc16a4 | Sharon and Mason Garrett | logged 1
 B23 1a179f8baca60588 | UNMATCHED: umpire file, 4105 Churchill Downs Dr, Austin 78746, State Farm (insured not named) | logged 0
 B23 19f6b77b2bcca2d2 | Fernando Garcia | logged 2
+B24 1a259ee08064247e | RETRY-429: Kevin Ho card search failed | logged 0
+B24 1a234c64718b8dfa | GEORGE & SANDRA MAHLER TEER | logged 1 | skipped-duplicate 1
+B24 1a2529ca8ef06972 | Lawrence Russell | logged 1
+B24 1a1f642c33fbf139 | RETRY-429: Ram Gudavalli (write unverified, check before re-adding) | logged 0
+B24 1a23c457253868c8 | NOISE: bare thank-you | logged 0
+B24 1a24201bdd316b59 | GEORGE & SANDRA MAHLER TEER | logged 1
