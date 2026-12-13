@@ -16,3 +16,21 @@ B13 1a26bd109d8edc54 | UNMATCHED?: Billy Thomas, Allstate, North Richland Hills 
 B13 1a26bd107f56a8e5 | UNMATCHED?: Vijaya Bandi, ASI 1601394-264402, Seagoville TX | logged 0
 B13 1a1e16d6b4d48fa7 | UNMATCHED?: Yen-Thi Kim Nguyen, SageSure HO-2025-415944117, Katy TX | logged 0
 B13 19ff79258daed288 | UNMATCHED?: Cody Wherley, Allstate 0795806488 | logged 0
+B17 1a1c08db94331bdb | UNMATCHED: Darlean Fulton, Travelers JHM2588, El Paso | logged 0
+B17 1a1b2ba25f4095c3 | UNMATCHED: Manish & Avani Ganatra, National General 260837392, Little Elm | logged 0
+B17 1a1b2d7923d53163 | UNMATCHED: Veronica Natividad, Farmers 5044232547-1, El Paso | logged 0
+B17 1a0bc36fff0ce3bc | UNMATCHED: Andrew Bradshaw, USAA 020622939-804, Leander | logged 0
+B17 1a0829aa153cc97f | Sheldon Cohen | logged 1
+B17 1a16ead65c924060 | Carol Knight | logged 1
+B15 1a1f458607570abf | Srinivas Makam | logged 1
+B15 1a1ee936704b7285 | UNMATCHED: Binh Le (1717 Goodwin Dr), Allstate 0831370648 | logged 0
+B15 1a1f008c37298920 | UNMATCHED: Binh Le (1921 Matterhorn Dr), Allstate 0831372115 | logged 0
+B15 1a1a1d5dff2f5aaa | UNMATCHED: Joe & Elvira Ramirez, GEICO/Standard Casualty 104850, Odessa | logged 0
+B15 1a1a274f103d169a | UNMATCHED: Francisco & Isidra Gabino, American Family 01010084862 | logged 0
+B15 1a232a94cd5eb01a | Sarah Shipman | logged 1
+B20 1a26b5a550ef9fbd | NOISE: signNow invite notices | logged 0
+B20 1a20a0e85a609436 | Diana & Ben Liles - comparison | logged 1
+B20 1a26b5595a62a0de | UNMATCHED: Sara McCoy / Sarah Johnson, Farmers 5036324153-1, 540 Windy Knoll Dr | logged 0
+B20 1a1eb9a260a7446b | NOISE: bare thank-you | logged 0
+B20 1a26b4f9c353d600 | UNMATCHED: Sara McCoy / Sarah Johnson, Farmers 5036324153-1 (settlement notice) | logged 0
+B20 1a18de779ee0d839 | Gary Dow | logged 1
