@@ -161,3 +161,15 @@ R3 1a26bd109d8edc54 | UNMATCHED: Billy Thomas, Allstate, North Richland Hills | 
 R3 1a26bd107f56a8e5 | UNMATCHED: Vijaya Bandi, ASI 1601394-264402, Seagoville | logged 0
 R3 1a1e16d6b4d48fa7 | Kim Nguyen (Paid list; matched by contacts, not claim #) | logged 1
 R3 19ff79258daed288 | UNMATCHED: Cody Wherley, Allstate 0795806488 | logged 0
+B01 1a261255b8ba4a2b | Dimitri Mizimakoski | logged 1
+B01 1a266ec6f1bf35c5 | Bruce and Mary Havel | logged 1
+B01 1a26642949fc8b6a | Frances Wylie | logged 1
+B01 1a266438ca5ee8d6 | FELIPE SERRANO | logged 1
+B01 1a2378b343afbede | JOSUE MILANES | logged 1
+B01 1a205c3e6642fd14 | Christina & Darrell Steward | logged 1
+B27 1a24372bd5c6ccb3 | BERNARD SHEPPARD | logged 2
+B27 1a243ef8090cb7db | Douglas Dahms | logged 1
+B27 1a26a9315f57d618 | UNMATCHED: Joong Kim, USAA 003503066-802 | logged 0
+B27 1a2663a0672380c4 | UNMATCHED: Alonzo Haynes, Allstate 0834698317, El Paso | logged 0
+B27 1a26a8c9eceda48c | NOISE: internal self-note | logged 0
+B27 1a2687f6a38735af | Taw Goh and Pei Gim Loo | logged 1
