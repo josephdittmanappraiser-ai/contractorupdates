@@ -180,3 +180,9 @@ B28 1a22ce626ce22631 | Ricardo Diaz | logged 1
 B28 1a232da1ed733bd7 | NANCY QUINTANILLA | logged 1
 B28 1a22a7be48fbe35a | Felipe Salinas (existing 12-12 item names wrong sender) | logged 0 | skipped-duplicate 1
 B28 1a1c67c10b8eb88b | Jonathan Kelley | logged 3
+B00 1a25cf0f54cd1881 | HELD: scheduled send 2026-12-14 to Grace Diaz re Alonzo Castillo (TFB) | logged 0
+B00 1a238c6f0b30347f | UNMATCHED: court-appointed umpire file, 6005 Southridge Pkwy, Allen TX (insured not named) | logged 0
+B00 1a1ae32e83f49d46 | John & Tiffany Romney - UMPIRE | logged 1
+B00 1a1c3e9771c4357e | DeMarco Wingwood and Lauren Wingwood | logged 1
+B00 1a256a18ae590070 | Kyler Sherrill and Marie Geovani | logged 1
+B00 1a267ec966390be1 | Savalia Phillips | logged 1
