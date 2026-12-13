@@ -100,3 +100,15 @@ B24 1a2529ca8ef06972 | Lawrence Russell | logged 1
 B24 1a1f642c33fbf139 | RETRY-429: Ram Gudavalli (write unverified, check before re-adding) | logged 0
 B24 1a23c457253868c8 | NOISE: bare thank-you | logged 0
 B24 1a24201bdd316b59 | GEORGE & SANDRA MAHLER TEER | logged 1
+B22 1a26b3a97d3af193 | TINA MACIAS | logged 3
+B22 1a1f05b8f9ea4160 | Clarence Beasley III | logged 1
+B22 1a26b37f502ed3ae | Fernando Garcia | logged 1
+B22 1a20b577cb9f582c | AMERICA ROBLES | logged 1
+B22 1a21021f1bdf6192 | Roslyn Williams | logged 1
+B22 1a26b313224517ff | NOISE: unmonitored-mailbox auto-reply | logged 0
+B02 1a266d7762f3ae5e | JERONIMO ROLO | logged 1
+B02 1a1d5eff40c21da6 | FREDDIE FORD | logged 1
+B02 1a23774f181f6103 | LAURA MARIN | logged 1
+B02 1a26de068486d57b | NOISE: general umpire-preference question to attorneys, no file | logged 0
+B02 1a2615d51b2fd261 | Jarrod Moss | logged 1
+B02 1a2617a4ca88a0bc | Andy Sendejo and Melissa Alaniz | logged 1
