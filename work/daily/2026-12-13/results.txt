@@ -1,0 +1,12 @@
+B14 1a0a0f32eb298c34 | RETRY-429: Jeff & Francine Perez, Nationwide 068339-GR | logged 0
+B14 1a0d3da150432b52 | RETRY-429: Dena Williams, Liberty Mutual 061826503 | logged 0
+B14 1a05c456a7ee188a | RETRY-429 (likely UNMATCHED): Ronald Orr, Allstate 0831160627, Carrollton | logged 0
+B14 1a2376cd5f9aa1c0 | AMBIGUOUS: Cody Cooper card has 259314-GR, email says 259299-GR | logged 0
+B14 1a22de8f892886bb | RETRY-429: TROY GRIFFIN card matched | logged 0
+B14 1a1f914e50674e9f | RETRY-429: KEVIN NAYFEH card matched | logged 0
+B05 1a1a14ef74299e17 | RETRY-429: Marlin Richardson card matched | logged 0
+B05 1a15efce0188c011 | RETRY-429: Cody Sherman card matched | logged 0
+B05 1a11ba685233ae50 | RETRY-429: Vanessa & Howard Jones card matched | logged 0
+B05 1a1545bda8545b0c | RETRY-429: Alberto Bazaldua card matched | logged 0
+B05 1a1312eb54c8b0f4 | RETRY-429: Tara & Lloyd Devinney card matched | logged 0
+B05 1a1a30986704a164 | RETRY-429: TONY MALAKKARAN card matched | logged 0
